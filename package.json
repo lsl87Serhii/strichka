@@ -1,0 +1,10 @@
+{
+  "name": "strichka",
+  "private": true,
+  "scripts": { "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4.177.0" },
+  "cloudflare": { "bindings": {
+    "APP_CODE": { "description": "Код входу у «Стрічку»: придумай сам, від 8 символів." },
+    "DB": { "description": "База для повідомлень. Залиш як є." }
+  } }
+}
